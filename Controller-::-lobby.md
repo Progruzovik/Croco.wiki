@@ -8,8 +8,8 @@
 _Метод:_ **GET**
 
 _Ответ:_
-* **painter** – художник: _Player_
-* **players** – список игроков, которые отгадывают: _[Player]_
+* **painter** – художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
+* **players** – список игроков, которые отгадывают: _[[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)]_
 
 ## /game
 Получить чат и нарисованное изображение.
@@ -18,7 +18,7 @@ _Метод:_ **GET**
 
 _Ответ:_
 * **messages** – список сообщений: _[[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)]_
-* **quads** – список нарисованных пикселей: _[Quad]_
+* **quads** – список нарисованных пикселей: _[[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)]_
 
 ## /message
 Отправить сообщение (сработает только когда игрок угадывает).
