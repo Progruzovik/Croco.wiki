@@ -3,12 +3,10 @@
 #Виды запросов
 
 ## /roles
-Роли игроков в комнате.
-
 _Метод:_ **GET**
 
 _Ответ:_
-* **painter** – художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
+* **painter** – текущий художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
 * **players** – список игроков, которые отгадывают: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
 
 ## /game
