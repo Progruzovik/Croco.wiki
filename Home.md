@@ -4,5 +4,5 @@
 Ответ – строка в формате JSON.
 
 ### Виды контроллеров:
-* [queue](/Progruzovik/CrocoAPI/wiki/\queue)
-* [lobby](/Progruzovik/CrocoAPI/wiki/\lobby)
+* [queue](/Progruzovik/CrocoAPI/wiki/\\queue)
+* [lobby](/Progruzovik/CrocoAPI/wiki/\\lobby)
