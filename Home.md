@@ -5,4 +5,4 @@
 
 ### Виды контроллеров:
 * [queue](/Progruzovik/CrocoAPI/wiki/Контроллер-queue)
-* [game](/Progruzovik/CrocoAPI/wiki/Контроллер-game)
+* [lobby](/Progruzovik/CrocoAPI/wiki/Контроллер-lobby)
