@@ -4,5 +4,5 @@
 Ответ (только на GET запросы) – строка в формате JSON.
 
 ### Виды контроллеров:
-* [queue](/Progruzovik/CrocoAPI/wiki/Controller-::-queue)
+* [player](/Progruzovik/CrocoAPI/wiki/Controller-::-player)
 * [lobby](/Progruzovik/CrocoAPI/wiki/Controller-::-lobby)
