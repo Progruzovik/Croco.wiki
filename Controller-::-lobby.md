@@ -17,7 +17,7 @@ _Ответ:_
 _Метод:_ **GET**
 
 _Ответ:_
-* **messages** – список сообщений: _[Message]_
+* **messages** – список сообщений: _[[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)]_
 * **quads** – список нарисованных пикселей: _[Quad]_
 
 ## /message
