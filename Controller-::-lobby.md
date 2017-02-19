@@ -6,8 +6,7 @@
 _Метод:_ **GET**
 
 _Ответ:_
-* **painter** – текущий художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
-* **players** – список игроков, которые отгадывают: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
+* **players** – список игроков в лобби: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
 
 ## /game
 Получить чат и нарисованное изображение.
