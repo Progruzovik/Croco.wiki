@@ -16,6 +16,7 @@ _Метод:_ **GET**
 _Ответ:_
 * **messages** – список сообщений: [_[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)_]
 * **quads** – список нарисованных квадратов: [_[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)_]
+* **isQuadsRedrawn** – _true_, если квадраты были перерисованы с нуля: _Boolean_
 
 ## /message
 Отправить сообщение (сработает, только если игрок угадывает).
