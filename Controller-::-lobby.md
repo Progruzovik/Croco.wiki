@@ -3,10 +3,13 @@
 #Виды запросов
 
 ## /players
+Получить игроков в лобби.
+
 _Метод:_ **GET**
 
 _Ответ:_
-* **players** – список игроков в лобби: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
+* **painter** – художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
+* **guessers** – список отгадывающих игроков: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
 
 ## /game
 Получить чат и нарисованное изображение.
