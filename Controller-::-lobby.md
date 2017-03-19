@@ -11,6 +11,12 @@ _Ответ:_
 * **painter** – художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
 * **guessers** – список отгадывающих игроков: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
 
+## /winner
+_Метод:_ **GET**
+
+_Ответ:_
+* **winner** – победитель: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
+
 ## /game
 Получить чат и нарисованное изображение.
 
