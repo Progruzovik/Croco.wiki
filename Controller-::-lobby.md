@@ -20,6 +20,14 @@ _Ответ:_
 * **quads** – список нарисованных квадратов: [_[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)_]
 * **quadsRedrawn** – было ли поле очищено с последнего запроса: _Boolean_
 
+## /messages
+Получить чат (для художника).
+
+_Метод:_ **GET**
+
+_Ответ:_
+* **messages** – список сообщений: [_[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)_]
+
 ## /message
 Отправить сообщение (сработает, только если игрок угадывает).
 
