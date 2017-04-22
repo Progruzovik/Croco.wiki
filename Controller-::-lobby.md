@@ -6,9 +6,9 @@
 _Метод:_ **GET**
 
 _Ответ:_
-* **painter** – художник: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
+* **painter** – художник (null, если покинул игру): _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)?_
 * **guessers** – список отгадывающих игроков: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
-* **winner** – победитель (null, если игра ещё идёт): _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_
+* **winner** – победитель (null, если игра ещё идёт): _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)?_
 
 ## /game
 Получить чат и нарисованное изображение.
