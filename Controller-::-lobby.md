@@ -16,9 +16,9 @@ _Ответ:_
 _Метод:_ **GET**
 
 _Ответ:_
-* **messages** – список сообщений: [_[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)_]
-* **quads** – список нарисованных квадратов: [_[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)_]
 * **quadsRemoved** – были ли какие-либо квадраты удалены с последнего запроса: _Boolean_
+* **quads** – список нарисованных квадратов: [_[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)_]
+* **messages** – список сообщений: [_[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)_]
 
 ## /message
 Отправить сообщение (сработает, только если игрок угадывает).
