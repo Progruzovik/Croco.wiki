@@ -7,7 +7,7 @@ _Метод:_ **GET**
 
 _Ответ:_
 * **painter** – художник (null, если покинул игру): _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)?_
-* **guessers** – список отгадывающих игроков: [_[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)_]
+* **guessers** – список отгадывающих игроков: _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)[]_
 * **winner** – победитель (null, если игра ещё идёт): _[Player](/Progruzovik/CrocoAPI/wiki/Object-::-Player)?_
 
 ## /game
@@ -17,8 +17,8 @@ _Метод:_ **GET**
 
 _Ответ:_
 * **quadsRemoved** – были ли какие-либо квадраты удалены с последнего запроса: _Boolean_
-* **quads** – список нарисованных квадратов: [_[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)_]
-* **messages** – список сообщений: [_[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)_]
+* **quads** – список нарисованных квадратов: _[Quad](/Progruzovik/CrocoAPI/wiki/Object-::-Quad)[]_
+* **messages** – список сообщений: _[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)[]_
 
 ## /quad/{number}
 Нарисовать квадрат (сработает, только если игрок рисует).
@@ -56,7 +56,7 @@ _Параметры:_
 _Метод:_ **GET**
 
 _Ответ:_
-* **messages** – список сообщений: [_[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)_]
+* **messages** – список сообщений: _[Message](/Progruzovik/CrocoAPI/wiki/Object-::-Message)[]_
 
 ## /mark/{number}
 Отметить сообщение (сработает, только если игрок рисует).
