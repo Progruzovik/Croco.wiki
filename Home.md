@@ -5,6 +5,6 @@
 * Тело ответа (только для GET запроса): строка в формате JSON
 * Информация о текущей сессии хранится в cookie
 
-### Виды контроллеров
+### Типы контроллеров
 * [player](/Progruzovik/CrocoAPI/wiki/Controller-::-player)
 * [lobby](/Progruzovik/CrocoAPI/wiki/Controller-::-lobby)
